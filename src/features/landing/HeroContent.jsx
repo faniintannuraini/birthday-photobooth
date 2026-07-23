@@ -1,27 +1,24 @@
 const HeroContent = () => {
   return (
-    <div>
-
-      <span className="text-pink-400 font-medium">
+    <div className="space-y-6">
+      <span className="inline-block rounded-full bg-pink-100 px-4 py-2 text-sm font-medium text-pink-500">
         🎂 Birthday Photobooth
       </span>
 
-      <h1 className="text-5xl font-bold text-gray-800 mt-4 leading-tight">
-        Halo,
+      <h1 className="text-5xl font-bold leading-tight text-gray-800">
+        Hello,
         <br />
-        Selamat Datang 👋
+        Fani 👋
       </h1>
 
-      <p className="text-gray-500 mt-6 leading-8 text-lg">
+      <p className="max-w-md text-lg leading-8 text-gray-500">
         Terima kasih sudah hadir di hari spesialku.
-        Aku sudah menyiapkan sebuah photobooth kecil
-        agar kita bisa mengabadikan momen bersama.
+        Yuk abadikan momen kita bersama melalui photobooth ini.
       </p>
 
-      <button className="mt-10 px-8 py-4 rounded-full bg-pink-300 hover:bg-pink-400 transition text-white font-semibold shadow-lg">
-        ✨ Abadikan Momen
+      <button className="rounded-full bg-pink-400 px-8 py-4 font-semibold text-white transition hover:bg-pink-500">
+        📸 Abadikan Momen
       </button>
-
     </div>
   );
 };
